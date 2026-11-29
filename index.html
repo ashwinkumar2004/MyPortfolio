@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashwin Kumar J | Java Backend Developer</title>
+  <meta name="description" content="Portfolio of Ashwin Kumar J, Java and Spring Boot developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="nav">
+    <a href="#home" class="logo">AK<span>.</span></a>
+    <nav id="menu" class="menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <!-- Animated light/dark switch. The knob slides and the icon changes. -->
+      <button id="themeBtn" class="switch" role="switch" aria-checked="false" aria-label="Dark mode">
+        <span class="knob">
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </span>
+      </button>
+      <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="status"><span class="dot"></span>Open to software developer roles</p>
+        <h1>Ashwin Kumar J</h1>
+        <p class="role">I'm a <span id="typed"></span><span class="cursor">|</span></p>
+        <p class="lead">I build REST APIs and database-backed apps with Java, Spring Boot and MySQL. I'm a tech enthusiast who loves clean code and turning complicated ideas into simple ones.</p>
+        <div class="btn-row">
+          <a href="#projects" class="btn primary">See my projects</a>
+          <a href="Ashwin_Kumar_J.pdf" class="btn" download>Download resume</a>
+        </div>
+      </div>
+
+      <!-- Interactive API card: click a tab and the "server" replies -->
+      <div class="api-card">
+        <div class="api-top">
+          <span class="method">GET</span>
+          <code id="endpoint">/api/profile</code>
+          <span class="code">200 OK</span>
+        </div>
+        <div class="api-tabs">
+          <button class="active" data-ep="profile">profile</button>
+          <button data-ep="skills">skills</button>
+          <button data-ep="experience">experience</button>
+        </div>
+<pre><code id="output" aria-live="polite"></code></pre>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <p>I'm a B.Tech graduate in Artificial Intelligence and Data Science from Akshaya College of Engineering and Technology. I completed two Java internships and built projects with Java, Spring Boot, MySQL and Python.</p>
+        <p>I currently work as a technical trainer and software tester, so I spend my days explaining code and finding the bugs in it. That makes me careful about quality. I'm now building full projects and practising DSA to grow into a software engineer role.</p>
+      </div>
+      <ul class="facts">
+        <li><strong>CGPA 7.44</strong> B.Tech, AI and Data Science</li>
+        <li><strong>2 internships</strong> Java and Full Stack Java</li>
+        <li><strong>2 awards</strong> Best Concept, Tech Day and HackXelerate'25</li>
+      </ul>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div><h3>Languages</h3>
+          <ul class="tags"><li>Java</li><li>Python</li><li>C</li><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></div>
+        <div><h3>Backend and data</h3>
+          <ul class="tags"><li>Spring Boot</li><li>REST APIs</li><li>MySQL</li><li>Flask</li></ul></div>
+        <div><h3>Tools</h3>
+          <ul class="tags"><li>Git</li><li>VS Code</li><li>IntelliJ</li><li>Eclipse</li></ul></div>
+        <div><h3>AI and vision</h3>
+          <ul class="tags"><li>YOLOv8</li><li>OpenCV</li><li>PyTesseract</li></ul></div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE (a real sequence, so a timeline fits) ========== -->
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <span class="date">May 2026 to now</span>
+          <h3>Technical Trainer and Software Tester</h3>
+          <p class="org">Six Phrase Edutech, Coimbatore</p>
+          <!-- EDIT: add real details, like which topics you teach or tools you test with -->
+          <p>Train learners in programming concepts with clear, step-by-step examples. Test software, report bugs and verify fixes.</p>
+        </li>
+        <li>
+          <span class="date">Jun to Jul 2025</span>
+          <h3>Java Programming Intern</h3>
+          <p class="org">Code Alpha, Remote</p>
+          <p>Built a stock trading simulator with buy and sell flows, portfolio tracking and market trend charts, using OOP to keep stock, transaction and user code modular.</p>
+        </li>
+        <li>
+          <span class="date">Aug to Sep 2024</span>
+          <h3>Full Stack Java Intern</h3>
+          <p class="org">Appin Technology, Coimbatore</p>
+          <p>Built a Student Grade Tracker and a Hotel Reservation System with Spring Boot, REST APIs and form validation. Restructured a monolithic codebase into clear layers.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ========== PROJECTS (links get added as you rebuild each one) ========== -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project">
+          <span class="chip">Rebuilding with live demo</span>
+          <h3>Smart Attendance Management System</h3>
+          <p>Live attendance marking, automatic PDF reports and email alerts for absences. Passwords use SHA-256 hashing and logins use sessions.</p>
+          <ul class="tags"><li>Java</li><li>MySQL</li></ul>
+          <!-- When it is on GitHub, add: <a href="YOUR-REPO-LINK">View code</a> -->
+        </article>
+        <article class="project">
+          <span class="chip">Rebuilding with live demo</span>
+          <h3>Third Vision: AI assistive system</h3>
+          <p>Helps visually impaired users by detecting objects, reading printed text and speaking the result aloud, with wake-word voice commands.</p>
+          <ul class="tags"><li>Python</li><li>YOLOv8</li><li>OpenCV</li><li>Flask</li></ul>
+        </article>
+        <article class="project">
+          <span class="chip">Rebuilding with live demo</span>
+          <h3>Stock Trading Platform</h3>
+          <p>Simulates a market where users buy and sell stocks and watch portfolio performance over time.</p>
+          <ul class="tags"><li>Java</li><li>OOP</li></ul>
+        </article>
+        <article class="project">
+          <span class="chip">Rebuilding with live demo</span>
+          <h3>Student Grade Tracker and Hotel Reservation</h3>
+          <p>Two Spring Boot apps with REST APIs, form validation and a dashboard UI.</p>
+          <ul class="tags"><li>Spring Boot</li><li>REST</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATES ========== -->
+    <section id="certificates" class="section">
+      <h2>Certificates</h2>
+      <ul class="certs">
+        <li><a href="https://drive.google.com/file/d/1GISPwkMiom5K-bk_suWvyP0tITS79Cpt/view" target="_blank" rel="noopener"><strong>Java Programming Internship</strong>Code Alpha, Jul 2025</a></li>
+        <li><a href="https://drive.google.com/file/d/1Mvvf33QY3nk2-9uIGZmHCO9hmQ5om0qJ/view" target="_blank" rel="noopener"><strong>Full Stack Java Internship</strong>Appin Technology, Aug 2024</a></li>
+        <li><a href="https://drive.google.com/file/d/1Qx6QvJ9zy38eA5N0c1WW7MbzxJNW1dPy/view" target="_blank" rel="noopener"><strong>Intel Hackathon</strong>KPR Institution, Oct 2024</a></li>
+        <li><a href="https://drive.google.com/file/d/1WDjwFYr4wrD7blw8JbEjGHQyhMzjuHBn/view" target="_blank" rel="noopener"><strong>Best Concept Award</strong>Tech Day, Akshaya College, May 2024</a></li>
+      </ul>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact">
+      <h2>Let's talk</h2>
+      <p>I'm looking for a software developer or software engineer role. Email is the fastest way to reach me. Tell me about the role and I'll get back to you.</p>
+      <a class="btn primary" href="mailto:ashwinkumar1867@gmail.com">ashwinkumar1867@gmail.com</a>
+      <div class="links">
+        <a href="https://github.com/ashwinkumar2004" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/ashwin-kumar-j2004/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://leetcode.com/u/Ashwin_Kumar_J/" target="_blank" rel="noopener">LeetCode</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><p>&copy; <span id="year"></span> Ashwin Kumar J</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
